@@ -1,4 +1,5 @@
 
+![封面](https://github.com/XiaoYeJIA10/MultiKEY-A.Smart.Remote.Control/blob/main/MultiKEY%20%E6%8A%96%E9%9F%B3%E5%B0%81%E9%9D%A2.png?raw=true)
 ![实物图正面.jpg](https://image.lceda.cn/oshwhub/pullImage/2c2799a9269e49edb09ed8b3c036a994.jpg)
 ![实物图侧面.jpg](https://image.lceda.cn/oshwhub/pullImage/412e607ddce7479f8ae4d077a9657c8f.jpg)
 ## 附件压缩包文件结构
